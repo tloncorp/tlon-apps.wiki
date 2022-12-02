@@ -20,7 +20,7 @@ On a granular level, there's a lot to check out in the update. We added threadin
 
 Finding your friends on the network is a lot easier with nickname search (and autocomplete). You can even start a secret society using our overhauled visibility settings, which adds an extra layer of privacy by hiding your group from on-network searches and makes joining invitation-only.
 
-![](https://d2w9rnfcy7mm78.cloudfront.net/18565982/original_b937c5cf226f03493efb5c170d85a84f.jpg)
+![](https://d2w9rnfcy7mm78.cloudfront.net/18565982/original_b937c5cf226f03493efb5c170d85a84f.jpg | width=500)
 
 So how soon is soon? Soon enough to fill you in on a few logistical considerations the imminent OTA presents. When we launch, we're going to migrate all data to the new system and tombstone the previous. Once the new system is installed, the old system will no longer be supported.
 
@@ -30,7 +30,7 @@ Before we ship the Landscape OTA, we're also releasing a kelvin update. If you'r
 
 If you're concerned about memory, we recommend upgrading its capacity, which you learn how to do [here](https://github.com/tloncorp/landscape-apps/wiki/Pre-OTA-instructions). While we plan to back everything up, if you're concerned about the stability of your data during migration, you can always do it on your own by following these [instructions](https://github.com/tloncorp/landscape-apps/wiki/Pre-OTA-instructions).
 
-![](https://d2w9rnfcy7mm78.cloudfront.net/18565981/original_8caa52a7278f75675cfcffe33dc99791.jpg)
+![](https://d2w9rnfcy7mm78.cloudfront.net/18565981/original_8caa52a7278f75675cfcffe33dc99791.jpg | width=500)
 
 The launch OTA will hit ships at different times. As it rolls out across the network, prepare for the possibility of downtime. Still, after thorough testing, we expect this process to run smoothly and relatively quickly.
 
