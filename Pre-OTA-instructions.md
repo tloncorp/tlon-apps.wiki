@@ -13,7 +13,7 @@ cp -r sampel-palnet sampel-archive
 Then, run:
 
 ```
-./urbit -X /gx/lens/export-all/noun -Y /archive sampel-archive
+./urbit -X --loom 32 /gx/lens/export-all/noun -Y /archive sampel-archive
 ```
 
 and copy the resulting .jam file wherever you save sensitive backups. You can safely delete the duplicate pier.
