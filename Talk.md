@@ -26,7 +26,7 @@ To read a thread of messages in a Groups chat channel, click the blue text under
 # How to react to a post
 
 
-### 1\.Emojis
+### Emojis
 You can add an emoji reaction to any post in a Groups chat channel and in Talk messages. To react, hover over the desired message, click the face `+` icon, and select the emoji you want to use.
 
 ![](https://i.postimg.cc/Lsy4mSW-Q/emoji.png)
@@ -35,7 +35,7 @@ You can add an emoji reaction to any post in a Groups chat channel and in Talk m
 # How to start a DM in Talk
 
 
-### 1\. New DM
+### New DM
 Click 'New Message' in the right panel (under your Urbit ID) and search for the person you want to chat with. Don't know their Urbit ID (or @p)? You can search by nickname. Once you find the Urbit ID you're looking for, type your message and press enter on your keyboard (or press the 'Send' button).
 
 ![](https://i.postimg.cc/63SM4KKn/18-talk-1.png)
@@ -61,7 +61,7 @@ After you start a new multi-party DM, you can give it a name and icon. Navigate 
 # How to add someone to a DM
 
 
-### 1\. Invite another party
+### Invite another party
 So you started a multi-party DM, but now you want to add someone new. Press the three dot edit button at the top of your chat. From there, you can invite new members.
 
 ![](https://i.postimg.cc/0Q8sXpKc/20-talk-3.png)
@@ -69,6 +69,6 @@ So you started a multi-party DM, but now you want to add someone new. Press the 
 
 # How to mention someone
 
-### 1\. Mention
+### Mention
 When entering text into the chat input, hit the '~' key and begin typing either the person’s nickname or @p. You can navigate this list by pressing the up or down keys, and refine the results further by typing more letters. Select the person you want to mention by clicking or pressing 'Enter'.
 
