@@ -1,4 +1,4 @@
-![](https://i.postimg.cc/gjfwvRRS/Small-Talk.jpg)
+<img src="https://i.postimg.cc/gjfwvRRS/Small-Talk.jpg" width="300px" />
 
 # How to download Small Talk
 
