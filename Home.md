@@ -5,9 +5,8 @@ Welcome to Landscape 1.
 This wiki includes:
 
 - **An overview of what's new and what's to come**
-- **A guide to quickly getting started**
-- **A table of contents**
-- **A series of 'How to Guides' for Groups, Talk, Small Talk, Notebook, and Gallery**
+- **[A guide to quickly getting started](https://github.com/tloncorp/landscape-apps/wiki/Getting-Started)**
+- **A series of 'How to Guides' for [Groups](https://github.com/tloncorp/landscape-apps/wiki/Groups), [Talk](https://github.com/tloncorp/landscape-apps/wiki/Talk), [Small Talk](https://github.com/tloncorp/landscape-apps/wiki/Small-Talk), [Notebook](https://github.com/tloncorp/landscape-apps/wiki/Notebook), [Gallery](https://github.com/tloncorp/landscape-apps/wiki/Gallery), and [Landscape](https://github.com/tloncorp/landscape-apps/wiki/Landscape)**
 
 Landscape 0 proved it was possible to build an operating system for Urbit. Landscape 1 demonstrates the utility of a truly interoperable system and includes a new suite of digital communication basics for communities to extend their capabilities.
 
