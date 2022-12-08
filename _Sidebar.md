@@ -1,3 +1,4 @@
+* [Pre-OTA Instructions](https://github.com/tloncorp/landscape-apps/wiki/Pre-OTA-Instructions)
 * [Home](https://github.com/tloncorp/landscape-apps/wiki/Groups)
 * [Gallery](https://github.com/tloncorp/landscape-apps/wiki/Gallery)
 * [Getting Started](https://github.com/tloncorp/landscape-apps/wiki/Getting-Started)
