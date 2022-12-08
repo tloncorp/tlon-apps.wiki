@@ -1,5 +1,3 @@
-<img src="https://i.postimg.cc/gjfwvRRS/Small-Talk.jpg" width="100px" />
-
 # How to download Small Talk
 
 Small Talk is an iOS native, mobile version of Talk. To download and try it out, follow these instructions:
