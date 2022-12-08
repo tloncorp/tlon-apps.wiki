@@ -2,7 +2,7 @@
 
 Welcome to Landscape 1.
 
-This collection includes:
+This wiki includes:
 
 - **An overview of what's new and what's to come**
 - **A guide to quickly getting started**
