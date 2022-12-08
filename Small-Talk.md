@@ -1,4 +1,4 @@
-<img src="https://i.postimg.cc/gjfwvRRS/Small-Talk.jpg" width="200px" />
+<img src="https://i.postimg.cc/gjfwvRRS/Small-Talk.jpg" width="100px" />
 
 # How to download Small Talk
 
