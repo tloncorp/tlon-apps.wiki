@@ -17,7 +17,7 @@ Download here: [https://testflight.apple.com/join/Yzj1SxSH](https://testflight.a
 # How to start a DM
 
 
-### 1\. Send a DM
+### Send a DM
 Click the plus (+) icon on the right side of the header. Then, enter the Urbit ID or nickname of the person you want to chat. Type your message and hit 'Send'.
 
 
