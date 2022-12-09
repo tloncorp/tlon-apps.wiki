@@ -10,7 +10,7 @@ This wiki includes:
 
 Landscape 0 proved it was possible to build an operating system for Urbit. Landscape 1 demonstrates the utility of a truly interoperable system and includes a new suite of digital communication basics for communities to extend their capabilities.
 
-This toolkit includes: *Groups*, *Talk*, our mobile app *Small Talk*. *Notebook* and *Gallery* are also independent apps; for now they're usable as integrations, but will eventually be released on their own.
+This toolkit includes: **Groups**, **Talk**, our mobile app **Small Talk**. **Notebook** and **Gallery** are also independent apps; for now they're usable as integrations, but will eventually be released on their own.
 
 We redesigned this toolkit to be modular, customizable, and to deliver the ease of use centralized services provide. When you use any of these apps, your data is totally portable and shared across each, a feature that other decentralized apps have struggled to support.
 
